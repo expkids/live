@@ -62,7 +62,7 @@ KBS News,https://www.youtube.com/watch?v=MuYY4L6C8ro
 
 
 YTN,https://www.youtube.com/watch?v=nSFcxAvIc4E
-YTN dmb,https://www.youtube.com/watch?v=2C2WCLhDsR4
+YTN dmb,https://www.youtube.com/watch?v=B0-AnhL12vw
 
 
 🌏記錄頻道,#genre#
