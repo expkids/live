@@ -21,8 +21,8 @@ TVBS選新聞Live,https://www.youtube.com/watch?v=m_dhMSvUCIc
 
 🇬🇧GBN,https://www.youtube.com/watch?v=EDbWwVR7i9Q
 🇬🇧NBC News Now, https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
-🇺🇸FOX,https://www.youtube.com/watch?v=d-s6VAEAkls
-🇺🇸NBC New,https://www.youtube.com/watch?v=ObAWq8EvQRc
+🇺🇸FOX,https://www.youtube.com/watch?v=rBDtR1zyvAA
+🇺🇸NBC New,https://www.youtube.com/watch?v=_pHI24HBdMQ
 🇺🇸abcNEWS,https://www.youtube.com/abcnews/live
 🇺🇸ABC7,https://www.youtube.com/watch?v=s3iVFJoxrYc
 🇺🇸Bloomberg News,https://www.youtube.com/watch?v=DxmDPrfinXY
@@ -30,7 +30,7 @@ TVBS選新聞Live,https://www.youtube.com/watch?v=m_dhMSvUCIc
 🇺🇸CNBC,https://www.youtube.com/watch?v=9NyxcX3rhQs
 🇺🇸Euronews,https://www.youtube.com/EuronewsUSA/live
 🇺🇸News 12,https://www.youtube.com/watch?v=JEtvLd4B-AY
-🇨🇦CBC News,https://www.youtube.com/watch?v=5vfaDsMhCF4
+🇨🇦CBC News,https://www.youtube.com/watch?v=GTaENpC2aF0
 🇩🇪DW News,https://www.youtube.com/watch?v=LuKwFajn37U
 
 
