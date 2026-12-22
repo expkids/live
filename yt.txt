@@ -32,8 +32,6 @@ TVBS選新聞Live,https://www.youtube.com/watch?v=m_dhMSvUCIc
 🇺🇸News 12,https://www.youtube.com/watch?v=JEtvLd4B-AY
 🇨🇦CBC News,https://www.youtube.com/watch?v=GTaENpC2aF0
 🇩🇪DW News,https://www.youtube.com/watch?v=LuKwFajn37U
-
-
 🇪🇺Euronews,https://www.youtube.com/watch?v=pykpO5kQJ98
 🇫🇷France24,https://www.youtube.com/watch?v=HvZt-nh9sGg
 🇶🇦Al Jazeera,https://www.youtube.com/watch?v=gCNeDWCI0vo
@@ -59,8 +57,6 @@ ANNnewsCH,https://www.youtube.com/watch?v=coYw-eVU0Ks
 KBS WORLD TV,https://www.youtube.com/watch?v=OxQQsIvJTTU
 KBS News,https://www.youtube.com/watch?v=MuYY4L6C8ro
 연합뉴스TV,https://www.youtube.com/watch?v=6QZ_qc75ihU
-
-
 YTN,https://www.youtube.com/watch?v=nSFcxAvIc4E
 YTN dmb,https://www.youtube.com/watch?v=B0-AnhL12vw
 
